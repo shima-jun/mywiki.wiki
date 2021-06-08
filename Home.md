@@ -164,3 +164,8 @@ DEFAULT Auth-Type := LDAP
 <       secret = test2
 < }
 ```
+正式な書き方
+client [IPアドレス]{
+    secret = 'word'
+    shortname = 'IPアドレスやドメイン（任意の内容で〇)
+}
