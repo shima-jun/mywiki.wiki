@@ -120,3 +120,47 @@ ldap
 ```
 
 ### /etc/raddb/mods-availableにある、ldapファイルを修正
+上記
+
+### ldapファイルをmods-enabledディレクトリへシンボリックリンク
+``` [root@ms1 mods-enabled]#ln -s ./../mods-enabled/ldap ```
+
+```
+[root@ms1 mods-enabled]# ll
+~~~~~~~~~省略~~~~~~~~~
+lrwxrwxrwx 1 root root    30  6月  8 09:50 ldap -> /etc/raddb/mods-available/ldap
+~~~~~~~~~省略~~~~~~~~~
+(グループをradiusdに変えてもいいかも)
+```
+### users、dictionaryをLDAP対応にする
+```
+[root@ms1 raddb]# vi users
+※最後に追記
+##追加
+DEFAULT Auth-Type := LDAP
+        Fall-Through = 1
+```
+```
+[root@ms1 raddb]# diff dictionary dictionary.org
+50,52d49
+<
+< ##追加
+< VALUE AUTH-Type               LADP   5
+```
+
+### clients.confは自PCのIPアドレスを登録
+```
+[root@ms1 raddb]# diff clients.conf clients.conf.org
+269,279d268
+<
+<
+< ###追加
+< client new1 {
+<       ipaddr = 10.1.4.8
+<       secret = test1
+< }
+< client new2 {
+<       ipaddr = 10.2.141.142
+<       secret = test2
+< }
+```
