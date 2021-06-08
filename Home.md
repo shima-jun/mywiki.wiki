@@ -24,40 +24,7 @@
  freeradius             3.0                                                 
  perl-DBI               1.641                                               
 
-トランザクションの概要
-=============================================================================
-インストール  4 パッケージ
-
-ダウンロードサイズの合計: 2.2 M
-インストール済みのサイズ: 6.1 M
-これでよろしいですか? [y/N]: y
-パッケージのダウンロード:
-                        [===               ] ---  B/s |   0  B     --:-- ETA                   100% [==================] 1.4 kB/s | 706  B     00:00 ETA(1/4): freeradius-3  0% [                  ] ---  B/s |   0  B     --:-- ETA(1/4): freeradius-ldap-3.0.20-3.module_el8.3 2.2 MB/s | 118 kB     00:00    
-(2-3/4): freeradius 15% [==-               ] 6.4 MB/s | 355 kB     00:00 ETA(2/4): freeradius-utils-3.0.20-3.module_el8. 3.2 MB/s | 242 kB     00:00    
-(3-4/4): perl-DBI-1 31% [=====-            ] 6.5 MB/s | 702 kB     00:00 ETA(3/4): perl-DBI-1.641-3.module_el8.1.0+199+8 6.8 MB/s | 740 kB     00:00    
-(4/4): freeradius-3 88% [===============-  ] 6.6 MB/s | 1.9 MB     00:00 ETA(4/4): freeradius-3.0.20-3.module_el8.3.0+47 5.8 MB/s | 1.1 MB     00:00    
------------------------------------------------------------------------------
-合計                                         3.2 MB/s | 2.2 MB     00:00     
-トランザクションの確認を実行中
-トランザクションの確認に成功しました。
-トランザクションのテストを実行中
-トランザクションのテストに成功しました。
-トランザクションを実行中
-  準備             :  [============                                    ] 1/1  準備             :  [========================                        ] 1/1  準備             :  [====================================            ] 1/1  準備             :                                                     1/1 
-  scriptletの実行中: freeradius-3.0.20-3.module_el8.3.0+476+0982bc20.x   1/4 
-  インストール     : freeradius-3.0.20-3.modu [                        ] 1/4  インストール     : freeradius-3.0.20-3.modu [=                       ] 1/4  インストール     : freeradius-3.0.20-3.modu [==                      ] 1/4  インストール     : freeradius-3.0.20-3.modu [===                     ] 1/4  インストール     : freeradius-3.0.20-3.modu [====                    ] 1/4  インストール     : freeradius-3.0.20-3.modu [=====                   ] 1/4  インストール     : freeradius-3.0.20-3.modu [======                  ] 1/4  インストール     : freeradius-3.0.20-3.modu [=======                 ] 1/4  インストール     : freeradius-3.0.20-3.modu [========                ] 1/4  インストール     : freeradius-3.0.20-3.modu [=========               ] 1/4  インストール     : freeradius-3.0.20-3.modu [==========              ] 1/4  インストール     : freeradius-3.0.20-3.modu [===========             ] 1/4  インストール     : freeradius-3.0.20-3.modu [============            ] 1/4  インストール     : freeradius-3.0.20-3.modu [=============           ] 1/4  インストール     : freeradius-3.0.20-3.modu [==============          ] 1/4  インストール     : freeradius-3.0.20-3.modu [===============         ] 1/4  インストール     : freeradius-3.0.20-3.modu [================        ] 1/4  インストール     : freeradius-3.0.20-3.modu [=================       ] 1/4  インストール     : freeradius-3.0.20-3.modu [==================      ] 1/4  インストール     : freeradius-3.0.20-3.modu [===================     ] 1/4  インストール     : freeradius-3.0.20-3.modu [====================    ] 1/4  インストール     : freeradius-3.0.20-3.modu [=====================   ] 1/4  インストール     : freeradius-3.0.20-3.modu [======================  ] 1/4  インストール     : freeradius-3.0.20-3.modu [======================= ] 1/4  インストール     : freeradius-3.0.20-3.module_el8.3.0+476+0982bc20.x   1/4 
-  scriptletの実行中: freeradius-3.0.20-3.module_el8.3.0+476+0982bc20.x   1/4 
-  インストール     : perl-DBI-1.641-3.module_ [                        ] 2/4  インストール     : perl-DBI-1.641-3.module_ [=                       ] 2/4  インストール     : perl-DBI-1.641-3.module_ [==                      ] 2/4  インストール     : perl-DBI-1.641-3.module_ [===                     ] 2/4  インストール     : perl-DBI-1.641-3.module_ [====                    ] 2/4  インストール     : perl-DBI-1.641-3.module_ [=====                   ] 2/4  インストール     : perl-DBI-1.641-3.module_ [======                  ] 2/4  インストール     : perl-DBI-1.641-3.module_ [=======                 ] 2/4  インストール     : perl-DBI-1.641-3.module_ [========                ] 2/4  インストール     : perl-DBI-1.641-3.module_ [=========               ] 2/4  インストール     : perl-DBI-1.641-3.module_ [==========              ] 2/4  インストール     : perl-DBI-1.641-3.module_ [===========             ] 2/4  インストール     : perl-DBI-1.641-3.module_ [============            ] 2/4  インストール     : perl-DBI-1.641-3.module_ [=============           ] 2/4  インストール     : perl-DBI-1.641-3.module_ [==============          ] 2/4  インストール     : perl-DBI-1.641-3.module_ [===============         ] 2/4  インストール     : perl-DBI-1.641-3.module_ [================        ] 2/4  インストール     : perl-DBI-1.641-3.module_ [=================       ] 2/4  インストール     : perl-DBI-1.641-3.module_ [==================      ] 2/4  インストール     : perl-DBI-1.641-3.module_ [===================     ] 2/4  インストール     : perl-DBI-1.641-3.module_ [====================    ] 2/4  インストール     : perl-DBI-1.641-3.module_ [=====================   ] 2/4  インストール     : perl-DBI-1.641-3.module_ [======================  ] 2/4  インストール     : perl-DBI-1.641-3.module_ [======================= ] 2/4  インストール     : perl-DBI-1.641-3.module_el8.1.0+199+8f0a6bbd.x86_   2/4 
-  インストール     : freeradius-utils-3.0.20- [                        ] 3/4  インストール     : freeradius-utils-3.0.20- [=                       ] 3/4  インストール     : freeradius-utils-3.0.20- [==                      ] 3/4  インストール     : freeradius-utils-3.0.20- [====                    ] 3/4  インストール     : freeradius-utils-3.0.20- [=====                   ] 3/4  インストール     : freeradius-utils-3.0.20- [======                  ] 3/4  インストール     : freeradius-utils-3.0.20- [========                ] 3/4  インストール     : freeradius-utils-3.0.20- [=========               ] 3/4  インストール     : freeradius-utils-3.0.20- [==========              ] 3/4  インストール     : freeradius-utils-3.0.20- [============            ] 3/4  インストール     : freeradius-utils-3.0.20- [=============           ] 3/4  インストール     : freeradius-utils-3.0.20- [===============         ] 3/4  インストール     : freeradius-utils-3.0.20- [================        ] 3/4  インストール     : freeradius-utils-3.0.20- [==================      ] 3/4  インストール     : freeradius-utils-3.0.20- [===================     ] 3/4  インストール     : freeradius-utils-3.0.20- [====================    ] 3/4  インストール     : freeradius-utils-3.0.20- [=====================   ] 3/4  インストール     : freeradius-utils-3.0.20- [======================  ] 3/4  インストール     : freeradius-utils-3.0.20- [======================= ] 3/4  インストール     : freeradius-utils-3.0.20-3.module_el8.3.0+476+0982   3/4 
-  インストール     : freeradius-ldap-3.0.20-3 [                        ] 4/4  インストール     : freeradius-ldap-3.0.20-3 [===                     ] 4/4  インストール     : freeradius-ldap-3.0.20-3 [==========              ] 4/4  インストール     : freeradius-ldap-3.0.20-3 [================        ] 4/4  インストール     : freeradius-ldap-3.0.20-3 [======================= ] 4/4  インストール     : freeradius-ldap-3.0.20-3.module_el8.3.0+476+0982b   4/4 
-  scriptletの実行中: freeradius-ldap-3.0.20-3.module_el8.3.0+476+0982b   4/4 
-[/usr/lib/tmpfiles.d/dovecot.conf:1] Line references path below legacy directory /var/run/, updating /var/run/dovecot → /run/dovecot; please update the tmpfiles.d/ drop-in file accordingly.
-
-  検証             : freeradius-3.0.20-3.module_el8.3.0+476+0982bc20.x   1/4 
-  検証             : freeradius-ldap-3.0.20-3.module_el8.3.0+476+0982b   2/4 
-  検証             : freeradius-utils-3.0.20-3.module_el8.3.0+476+0982   3/4 
-  検証             : perl-DBI-1.641-3.module_el8.1.0+199+8f0a6bbd.x86_   4/4 
-
+~~~~~~~~~~~~~~~~省略~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 インストール済み:
   freeradius-3.0.20-3.module_el8.3.0+476+0982bc20.x86_64                     
   freeradius-ldap-3.0.20-3.module_el8.3.0+476+0982bc20.x86_64                
@@ -165,7 +132,12 @@ DEFAULT Auth-Type := LDAP
 < }
 ```
 正式な書き方
+```
 client [IPアドレス]{
     secret = 'word'
     shortname = 'IPアドレスやドメイン（任意の内容で〇)
 }
+```
+## 4.デバック環境テスト
+
+## 5.パケットキャプチャ
