@@ -149,9 +149,9 @@ RADIUSサーバのデバックモード
 |1|0.000000|自PCIP|RADIUSサーバIP|RADIUS|92|Access-Request id=25|
 |2|0.000886|RADIUSサーバIP|LDAPサーバIP|LDAP|73|unbindRequest(2) |
 |18|0.020540|RADIUSサーバIP|LDAPサーバIP|LDAP|215|searchRequest(2) "dc=example08,dc=jp" wholeSubtree |
-|19|0.021504|LDAPサーバIP|RADIUSサーバIP|LDAP|599|searchResEntry(2) "uid=pncuser003,ou=people,dc=example08,dc=jp" |
+|19|0.021504|LDAPサーバIP|RADIUSサーバIP|LDAP|599|searchResEntry(2) "uid=pncuser,ou=people,dc=example00,dc=jp" |
 |20|0.021632|LDAPサーバIP|RADIUSサーバIP|LDAP|80|searchResDone(2) success  [1 result]|
 |31|0.105394|LDAPサーバIP|RADIUSサーバIP|LDAP|80|bindResponse(3) success |
-|32|0.105713|RADIUSサーバIP|LDAPサーバIP|LDAP|180|modifyRequest(2) "uid=example,ou=people,dc=example000,dc=jp" |
+|32|0.105713|RADIUSサーバIP|LDAPサーバIP|LDAP|180|modifyRequest(2) "uid=example,ou=people,dc=example00,dc=jp" |
 |33|0.108687|LDAPサーバIP|RADIUSサーバIP|LDAP|80|modifyResponse(2) success |
 |35|0.108956|RADIUSサーバIP|LDAPサーバIP|RADIUS|62|Access-Accept id=25|
