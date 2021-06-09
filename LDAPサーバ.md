@@ -148,6 +148,8 @@ Are you ready to install? [no]:  yes
 Starting installation...
 Completed installation for ms2
 ```
+
+インスタンス削除する方法
 ```
 インスタンス名
 [root@ms2 /]# /usr/sbin/dsctl -l
