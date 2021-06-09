@@ -1,1 +1,2 @@
-[RADIUS](https://github.com/shima-jun/mywiki/wiki/LDAP%E3%82%B5%E3%83%BC%E3%83%90)
+- [RADIUSサーバ](https://github.com/shima-jun/mywiki/wiki/LDAP%E3%82%B5%E3%83%BC%E3%83%90)
+- [LDAPサーバ](https://github.com/shima-jun/mywiki/wiki/RADIUS%E3%82%B5%E3%83%BC%E3%83%90)
