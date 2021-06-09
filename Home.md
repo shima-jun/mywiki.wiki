@@ -1,3 +1,4 @@
+$lsx()
 # RADIUS
 1. インストール
 1. firewall
