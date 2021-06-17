@@ -264,3 +264,124 @@ no ip http server
 no ip http secure-server
 ip route 0.0.0.0 0.0.0.0 192.168.8.129
 ```
+
+## ルート情報
+### R1ルート情報
+```
+
+      1.0.0.0/32 is subnetted, 1 subnets
+C        1.1.1.1 is directly connected, Loopback0
+      172.16.0.0/16 is variably subnetted, 3 subnets, 2 masks
+O E2     172.16.10.0/24 [110/5] via 192.168.3.2, 00:08:13, Ethernet0/2
+O        172.16.11.0/24 [110/40] via 192.168.3.2, 00:08:13, Ethernet0/2
+O E2     172.16.12.2/32 [110/20] via 192.168.3.2, 00:08:13, Ethernet0/2
+      192.168.1.0/24 is variably subnetted, 2 subnets, 2 masks
+C        192.168.1.0/24 is directly connected, Ethernet0/0
+L        192.168.1.254/32 is directly connected, Ethernet0/0
+      192.168.2.0/24 is variably subnetted, 2 subnets, 2 masks
+C        192.168.2.0/30 is directly connected, Ethernet0/1
+L        192.168.2.1/32 is directly connected, Ethernet0/1
+      192.168.3.0/24 is variably subnetted, 2 subnets, 2 masks
+C        192.168.3.0/30 is directly connected, Ethernet0/2
+L        192.168.3.1/32 is directly connected, Ethernet0/2
+      192.168.4.0/30 is subnetted, 1 subnets
+O        192.168.4.0 [110/20] via 192.168.3.2, 00:08:13, Ethernet0/2
+      192.168.5.0/30 is subnetted, 1 subnets
+O        192.168.5.0 [110/20] via 192.168.2.2, 00:08:13, Ethernet0/1
+      192.168.6.0/30 is subnetted, 1 subnets
+O        192.168.6.0 [110/30] via 192.168.3.2, 00:08:13, Ethernet0/2
+                     [110/30] via 192.168.2.2, 00:08:13, Ethernet0/1
+O     192.168.7.0/24 [110/30] via 192.168.2.2, 00:08:13, Ethernet0/1
+      192.168.8.0/29 is subnetted, 1 subnets
+O        192.168.8.0 [110/30] via 192.168.3.2, 00:08:13, Ethernet0/2
+```
+
+### R4ルート情報
+```
+
+      4.0.0.0/32 is subnetted, 1 subnets
+C        4.4.4.4 is directly connected, Loopback0
+      172.16.0.0/16 is variably subnetted, 3 subnets, 2 masks
+R        172.16.10.0/24 [120/1] via 192.168.8.2, 00:00:07, Ethernet0/2
+O        172.16.11.0/24 [110/20] via 192.168.8.3, 01:30:56, Ethernet0/2
+O E2     172.16.12.2/32 [110/20] via 192.168.8.3, 01:30:56, Ethernet0/2
+O     192.168.1.0/24 [110/30] via 192.168.4.1, 00:09:01, Ethernet0/0
+      192.168.2.0/30 is subnetted, 1 subnets
+O        192.168.2.0 [110/30] via 192.168.6.2, 00:09:01, Ethernet0/1
+                     [110/30] via 192.168.4.1, 00:09:01, Ethernet0/0
+      192.168.3.0/30 is subnetted, 1 subnets
+O        192.168.3.0 [110/20] via 192.168.4.1, 01:41:15, Ethernet0/0
+      192.168.4.0/24 is variably subnetted, 2 subnets, 2 masks
+C        192.168.4.0/30 is directly connected, Ethernet0/0
+L        192.168.4.2/32 is directly connected, Ethernet0/0
+      192.168.5.0/30 is subnetted, 1 subnets
+O        192.168.5.0 [110/20] via 192.168.6.2, 00:09:01, Ethernet0/1
+      192.168.6.0/24 is variably subnetted, 2 subnets, 2 masks
+C        192.168.6.0/30 is directly connected, Ethernet0/1
+L        192.168.6.1/32 is directly connected, Ethernet0/1
+O     192.168.7.0/24 [110/20] via 192.168.6.2, 00:09:01, Ethernet0/1
+      192.168.8.0/24 is variably subnetted, 2 subnets, 2 masks
+C        192.168.8.0/29 is directly connected, Ethernet0/2
+L        192.168.8.1/32 is directly connected, Ethernet0/2
+```
+
+### R6ルート情報
+```
+      172.16.0.0/16 is variably subnetted, 4 subnets, 2 masks
+C        172.16.10.0/24 is directly connected, Ethernet0/1
+L        172.16.10.1/32 is directly connected, Ethernet0/1
+R        172.16.11.0/24 [120/1] via 192.168.8.3, 00:00:03, Ethernet0/0
+R        172.16.12.2/32 [120/1] via 192.168.8.3, 00:00:03, Ethernet0/0
+R     192.168.1.0/24 [120/1] via 192.168.8.1, 00:00:03, Ethernet0/0
+      192.168.2.0/30 is subnetted, 1 subnets
+R        192.168.2.0 [120/1] via 192.168.8.1, 00:00:03, Ethernet0/0
+      192.168.3.0/30 is subnetted, 1 subnets
+R        192.168.3.0 [120/1] via 192.168.8.1, 00:00:03, Ethernet0/0
+      192.168.4.0/30 is subnetted, 1 subnets
+R        192.168.4.0 [120/1] via 192.168.8.1, 00:00:03, Ethernet0/0
+      192.168.5.0/30 is subnetted, 1 subnets
+R        192.168.5.0 [120/1] via 192.168.8.1, 00:00:03, Ethernet0/0
+      192.168.6.0/30 is subnetted, 1 subnets
+R        192.168.6.0 [120/1] via 192.168.8.1, 00:00:03, Ethernet0/0
+R     192.168.7.0/24 [120/1] via 192.168.8.1, 00:00:03, Ethernet0/0
+      192.168.8.0/24 is variably subnetted, 2 subnets, 2 masks
+C        192.168.8.0/29 is directly connected, Ethernet0/0
+L        192.168.8.2/32 is directly connected, Ethernet0/0
+```
+
+### R7ルート情報
+```
+
+      7.0.0.0/32 is subnetted, 1 subnets
+C        7.7.7.7 is directly connected, Loopback0
+      172.16.0.0/16 is variably subnetted, 4 subnets, 2 masks
+O E2     172.16.10.0/24 [110/5] via 192.168.8.2, 01:38:17, Ethernet0/0
+C        172.16.11.0/24 is directly connected, Ethernet0/2
+L        172.16.11.1/32 is directly connected, Ethernet0/2
+S        172.16.12.2/32 [1/0] via 192.168.8.130
+O     192.168.1.0/24 [110/40] via 192.168.8.1, 00:10:28, Ethernet0/0
+      192.168.2.0/30 is subnetted, 1 subnets
+O        192.168.2.0 [110/40] via 192.168.8.1, 00:10:28, Ethernet0/0
+      192.168.3.0/30 is subnetted, 1 subnets
+O        192.168.3.0 [110/30] via 192.168.8.1, 01:42:06, Ethernet0/0
+      192.168.4.0/30 is subnetted, 1 subnets
+O        192.168.4.0 [110/20] via 192.168.8.1, 01:42:06, Ethernet0/0
+      192.168.5.0/30 is subnetted, 1 subnets
+O        192.168.5.0 [110/30] via 192.168.8.1, 00:10:28, Ethernet0/0
+      192.168.6.0/30 is subnetted, 1 subnets
+O        192.168.6.0 [110/20] via 192.168.8.1, 00:10:28, Ethernet0/0
+O     192.168.7.0/24 [110/30] via 192.168.8.1, 00:10:28, Ethernet0/0
+      192.168.8.0/24 is variably subnetted, 4 subnets, 3 masks
+C        192.168.8.0/29 is directly connected, Ethernet0/0
+L        192.168.8.3/32 is directly connected, Ethernet0/0
+C        192.168.8.128/30 is directly connected, Ethernet0/1
+L        192.168.8.129/32 is directly connected, Ethernet0/1
+```
+
+## 疎通確認
+- PC1-PC2
+- PC1-PC3
+- PC1-PC4
+- PC1-PC5
+- PC5-PC1
+- PC5-PC3
