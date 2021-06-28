@@ -385,3 +385,10 @@ L        192.168.8.129/32 is directly connected, Ethernet0/1
 - PC1-PC5
 - PC5-PC1
 - PC5-PC3
+
+
+## 追加
+スタティックルートの再配布<br>
+redistribute static<br>
+デフォルトルートの再配布<br>
+default-information originate
