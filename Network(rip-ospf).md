@@ -389,6 +389,6 @@ L        192.168.8.129/32 is directly connected, Ethernet0/1
 
 ## 追加
 スタティックルートの再配布<br>
-`redistribute static`
+```redistribute static```
 デフォルトルートの再配布<br>
-`default-information originate`
+```default-information originate```
